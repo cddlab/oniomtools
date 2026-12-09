@@ -1,0 +1,22 @@
+source leaprc.protein.ff14SB
+source leaprc.water.tip3p
+source leaprc.gaff2
+loadamberparams frcmod.ionsjc_tip3p
+loadamberprep anion_pohb.prep
+loadamberprep peroxide2.prep
+loadAmberparams frcmod.fap
+
+#read a PDB file
+mol = loadPDB phbh_ligands.pdb
+center mol
+translate mol {-33.53, -37.92, -45.93}
+center mol
+addIons mol Cl- 0
+addIons mol Na+ 0
+solvateBox mol TIP3PBOX 8.0
+charge mol
+
+saveAmberParm mol leap.parm7 leap.rst7
+
+savePDB mol leap.pdb
+quit

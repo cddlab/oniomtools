@@ -1,0 +1,16 @@
+%chk=mini.chk
+#p opt oniom(hf/sto-3g:amber) nosymm geom=connectivity
+
+mini ONIOM template for extractcoords tests
+
+0 1 0 1 0 1
+ N-N3-0.159200   -1   1.00000000   2.00000000   3.00000000 L
+ H-H-0.198400 -1 1.23456789 -2.5 3.14159 L
+ C-CA--0.492300   0    -1.234567    5.678901    9.012345 H
+ O-O--0.616000  0  0.000  0.000  0.000 H
+
+ 1 2 1.0 3 1.0
+ 2
+ 3 4 2.0
+ 4
+

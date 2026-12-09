@@ -1,0 +1,4 @@
+# gtable -f input list (one Gaussian output path per line)
+testfiles/gtable/a.log
+testfiles/gtable/b.log
+testfiles/gtable/c.log

@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# env files
+.venv
+.pytest_cache
+.vscode
+.coverage
+.ruff_cache
+.claude
+.DS_Store
+uv.lock
+# data dir
+sandbox.py
+data/
+oniomtools/prep_calc.py
+testfiles/pdb2oniom/stripped*
+# gaussian files
+*.log
+testfiles/pdb2oniom/*.gjf
+testfiles/pdb2oniom/*.onb
+# claude files
+CLAUDE.md

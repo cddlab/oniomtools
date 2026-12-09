@@ -1,0 +1,20 @@
+- route:
+  - p
+  - opt:
+    - quadmac
+    - calcfc
+    - maxstep: 5
+  - oniom:
+    - m062x/6-31g(d,p)
+    - amber: softonly
+  - scf:
+    - xqc
+    - intrep
+    - maxconventionalcyc: 80
+  - geom: connectivity
+  - nosymm: true
+  - iop:
+    - 2/15: 3
+  - Amber:
+    - FirstEquiv: true
+...
